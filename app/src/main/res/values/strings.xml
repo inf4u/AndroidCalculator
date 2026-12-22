@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الآلة الحاسبة</string>
+    <string name="history_title">السجل</string>
+    <string name="history_empty">لا توجد عمليات محفوظة بعد</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="scientific_mode">علمية</string>
+    <string name="basic_mode">أساسية</string>
+    <string name="toggle_theme">تبديل المظهر</string>
+    <string name="delete_last">حذف آخر رمز</string>
+    <string name="error_divide_by_zero">لا يمكن القسمة على صفر</string>
+    <string name="error_invalid_expression">تعبير غير صالح</string>
+    <string name="error_math">خطأ رياضي</string>
+</resources>

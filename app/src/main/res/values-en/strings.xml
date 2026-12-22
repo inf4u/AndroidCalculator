@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="history_title">History</string>
+    <string name="history_empty">No saved calculations yet</string>
+    <string name="clear_history">Clear history</string>
+    <string name="scientific_mode">Sci</string>
+    <string name="basic_mode">Basic</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="delete_last">Delete last character</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_math">Math error</string>
+</resources>
